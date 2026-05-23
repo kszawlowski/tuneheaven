@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: tuneheaven
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: 'update'
+  datasource:
+    url: "jdbc:sqlite:./app.db"
+    driver-class-name: "org.sqlite.JDBC"
+app:
+  song-export-path: '/opt/tuneheaven/import'
+  report-export-path: '/opt/tuneheaven/export'
+  low-volume-warning-recipents:
+    - 'wazna.osoba.na.stanowisku.dyrektorskim@tuneheaven.com'
+  low-youth-volume-warning-recipents:
+    - 'departament.do.spraw.mlodziezy@tuneheaven.com'
+    - 'alerty.spadku@tuneheaven.com'

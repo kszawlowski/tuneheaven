@@ -1,0 +1,14 @@
+version: '3.6'
+
+services:
+  tuneheaven:
+    image: openjdk:17-ea-slim
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/opt/tuneheaven/
+#      - gradle-cache:/home/webwave-dev/.gradle/:rw
+    environment:
+      - TZ=Europe/Warsaw
+    command: ["sleep", "infinity"]
+
